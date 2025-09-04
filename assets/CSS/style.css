@@ -1,0 +1,24 @@
+.CV .sidebar ul li {
+  list-style: none;
+  transition: all 0.2s;
+}
+.CV .sidebar ul li:hover {
+  color: lightsteelblue;
+  cursor: pointer;
+}
+.CV .d-flex i {
+  transition: all 0.2s;
+}
+.CV .d-flex i:hover {
+  color: rgb(43, 43, 144);
+}
+.hero-section {
+  background-image: url(../images/iportfolio/my-profile-img.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 600px;
+}
+.nav-tabs ul li:hover {
+  color: rgb(35, 74, 202);
+  cursor: pointer;
+}
